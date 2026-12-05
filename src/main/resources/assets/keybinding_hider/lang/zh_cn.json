@@ -1,0 +1,10 @@
+{
+  "config.keybinding_hider.title": "按键绑定隐藏器",
+  "config.keybinding_hider.switch.show": "显示",
+  "config.keybinding_hider.switch.hide": "§c隐藏",
+  "config.keybinding_hider.apply": "保存并退出",
+  "config.keybinding_hider.keybinding.tooltip": "按键绑定: %s",
+  "config.keybinding_hider.category.tooltip": "按键分类: %s",
+  "config.keybinding_hider.hiddenKeyBindingsUseUnknown": "将隐藏的按键绑定设置为「未指定」",
+  "config.keybinding_hider.hiddenKeyBindingsUseUnknown.tooltip": "将隐藏的按键绑定设置为「未指定」，以避免按键绑定冲突"
+}

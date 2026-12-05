@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.yzf.keybinding_hider.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "KeyBindsListMixin",
+    "KeyMappingMixin",
+    "TitleScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

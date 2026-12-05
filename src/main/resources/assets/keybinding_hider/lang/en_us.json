@@ -1,0 +1,10 @@
+{
+  "config.keybinding_hider.title": "KeyBinding Hider",
+  "config.keybinding_hider.switch.show": "Show",
+  "config.keybinding_hider.switch.hide": "§cHide",
+  "config.keybinding_hider.apply": "Save & Quit",
+  "config.keybinding_hider.keybinding.tooltip": "KeyBinding: %s",
+  "config.keybinding_hider.category.tooltip": "Category: %s",
+  "config.keybinding_hider.hiddenKeyBindingsUseUnknown": "HiddenKeyBindingsUseUnknown",
+  "config.keybinding_hider.hiddenKeyBindingsUseUnknown.tooltip": "Set hidden key bindings to Unknown to prevent key binding conflicts"
+}
